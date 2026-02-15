@@ -1,0 +1,9 @@
+streamlit
+langchain
+langchain-groq
+langchain-community
+langgraph
+python-dotenv
+requests
+pydantic
+duckduckgo-search
